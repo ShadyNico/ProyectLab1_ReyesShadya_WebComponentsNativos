@@ -30,6 +30,11 @@ class MiDirection extends HTMLElement {
                 transition: all 0.3s ease;
                 cursor: pointer;
             }
+            
+            img{
+                max-width: 100%;
+                height: auto;
+            }
 
         </style>
         
